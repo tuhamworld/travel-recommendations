@@ -57,28 +57,28 @@ nav {
     padding: 0.5rem 1rem 0.5rem 1rem;
     align-items: center;
     gap: 1rem;
-    
+
 
 }
 
 
 
-input[type="search"]{
+input[type="search"] {
     color: #007777;
     border: none;
 }
 
-input[type="search"]::placeholder{
+input[type="search"]::placeholder {
     color: #007777;
     border: none;
 }
 
-.search-icon{
-        width: 20px;
-        color: black;
-        height: 20px;
-        color: red;
-        cursor: pointer;
+.search-icon {
+    width: 20px;
+    color: black;
+    height: 20px;
+    color: red;
+    cursor: pointer;
 }
 
 
@@ -109,7 +109,7 @@ header {
     display: flex;
     justify-content: flex-start;
     min-height: 80vh;
-    align-items: center;
+    align-items: flex-start;
     gap: 5rem;
     padding: 2rem 2rem 4rem 2rem;
 
@@ -190,7 +190,7 @@ header>* {
     cursor: pointer;
 }
 
-.hero__far-right-container{
+.hero__far-right-container {
     border: solid 1px #fff;
     color: #fff;
     display: flex;
@@ -199,31 +199,32 @@ header>* {
 }
 
 
-.card{
+.card {
     padding: 1rem;
     background-color: #fff;
     display: flex;
     flex-direction: column;
     gap: 0.5rem
 }
-.item-image{
+
+.item-image {
     width: 300px;
     border-radius: 10px;
-    
+
 }
 
-.item-title{
+.item-title {
     color: #000;
     font-weight: 500;
 
 }
 
-.item-description{
+.item-description {
     color: #000;
 
 }
 
-.item-btn{
+.item-btn {
     background-color: #007777;
     color: #fff;
     padding: 0.5rem 1rem;
@@ -246,6 +247,7 @@ header>* {
 
 /* Responsive styles */
 @media (max-width: 768px) {
+
     /* Navbar responsive */
     nav {
         flex-wrap: wrap;
@@ -253,11 +255,11 @@ header>* {
         padding: 1rem;
         position: relative;
     }
-    
+
     #logo {
         order: 1;
     }
-    
+
     .mobile-menu-btn {
         display: block;
         order: 3;
@@ -265,7 +267,7 @@ header>* {
         right: 1rem;
         top: 1rem;
     }
-    
+
     #navlinks {
         display: none;
         order: 4;
@@ -276,16 +278,16 @@ header>* {
         padding-top: 1rem;
         border-top: 1px solid rgba(255, 255, 255, 0.2);
     }
-    
+
     #navlinks.active {
         display: flex;
     }
-    
+
     #navlinks a {
         margin: 0;
         padding: 0.5rem 0;
     }
-    
+
     .searchBox {
         order: 2;
         width: 100%;
@@ -293,17 +295,17 @@ header>* {
         flex-wrap: wrap;
         gap: 0.5rem;
     }
-    
+
     .searchBox input {
         flex: 1;
         min-width: 150px;
     }
-    
+
     .searchBox button {
         padding: 0.5rem 1rem;
         font-size: 0.9rem;
     }
-    
+
     /* Hero section responsive */
     header {
         flex-direction: column;
@@ -312,43 +314,43 @@ header>* {
         min-height: auto;
         height: auto;
     }
-    
+
     .hero__left-container {
         flex-direction: row;
         justify-content: center;
         gap: 2rem;
         width: 100%;
     }
-    
+
     .hero__left-container .hero__line {
         display: none;
     }
-    
+
     .hero__left-container .hero__social-icons {
         flex-direction: row;
         gap: 1rem;
     }
-    
+
     .hero__right-container {
         width: 100%;
         text-align: center;
         align-items: center;
     }
-    
+
     .hero__right-container .hero__title {
         font-size: 2rem;
     }
-    
+
     .hero__right-container .hero__description {
         font-size: 0.9rem;
         line-height: 1.5;
     }
-    
+
     .hero__far-right-container {
         width: 100%;
         border: none;
     }
-    
+
     .item-image {
         width: 100%;
         max-width: 300px;
@@ -360,19 +362,19 @@ header>* {
     #logo h1 {
         font-size: 1.2rem;
     }
-    
+
     .hero__right-container .hero__title {
         font-size: 1.5rem;
     }
-    
+
     .hero__right-container .hero__description {
         font-size: 0.8rem;
     }
-    
+
     .searchBox {
         padding: 0.5rem;
     }
-    
+
     .searchBox button {
         padding: 0.4rem 0.8rem;
         font-size: 0.8rem;

@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     padding: 0;
     margin: 0;
@@ -48,6 +49,47 @@ nav {
     font-weight: 500;
 }
 
+.searchBox {
+    display: flex;
+    background-color: #fff;
+    color: #007777;
+    border-radius: 15px;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    align-items: center;
+    gap: 1rem;
+
+
+}
+
+
+
+input[type="search"] {
+    color: #007777;
+    border: none;
+}
+
+input[type="search"]::placeholder {
+    color: #007777;
+    border: none;
+}
+
+.search-icon {
+    width: 20px;
+    color: black;
+    height: 20px;
+    color: red;
+    cursor: pointer;
+}
+
+
+.btn {
+    background-color: #007777;
+    color: #fff;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
 
 
 
@@ -65,9 +107,10 @@ header {
     background: url("../assets/images/island-picture.webp") center/cover no-repeat;
     position: relative;
     display: flex;
+    flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    height: 90vh;
+    min-height: 90vh;
     gap: 6rem;
     padding: 0rem 2rem 0rem 2rem;
 
@@ -84,6 +127,54 @@ header::before {
 header>* {
     position: relative;
     z-index: 1;
+}
+
+.top-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+}
+
+.bottom-container {
+    display: flex;
+    gap: 7rem;
+    align-items: center;
+}
+
+.card {
+    padding: 1rem;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem
+}
+
+.item-image {
+    width: 300px;
+    border-radius: 10px;
+
+}
+
+.item-title {
+    color: #000;
+    font-weight: 500;
+
+}
+
+.item-description {
+    color: #000;
+
+}
+
+.item-btn {
+    background-color: #007777;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border: none;
+    width: fit-content;
+    cursor: pointer;
+
 }
 
 .hero__left-container {
@@ -129,17 +220,18 @@ header>* {
     text-transform: uppercase;
     font-size: 3rem;
 }
+
 .hero__right-container .hero__description {
     color: #fff;
 }
 
-.right-text{
+.right-text {
     display: flex;
     flex-direction: column;
     gap: 2rem;
 }
 
-.right-form form{
+.right-form form {
     display: flex;
     flex-direction: column;
     /* width: 500px; */
@@ -161,21 +253,23 @@ form input {
 
 }
 
-form input::placeholder, form textarea::placeholder{
+form input::placeholder,
+form textarea::placeholder {
     color: #ffffff56;
     padding-left: 10px;
-    
+
 }
 
-form textarea{
+form textarea {
     background-color: transparent;
     padding: 0.5rem 0rem 0.5rem 0rem;
 }
-form label{
+
+form label {
     color: #fff;
 }
 
-input[type="submit"]{
+input[type="submit"] {
     background-color: #2d646be0;
     color: #fff;
 
@@ -194,6 +288,7 @@ input[type="submit"]{
 
 /* Responsive styles */
 @media (max-width: 768px) {
+
     /* Navbar responsive */
     nav {
         flex-wrap: wrap;
@@ -201,11 +296,11 @@ input[type="submit"]{
         padding: 1rem;
         position: relative;
     }
-    
+
     #logo {
         order: 1;
     }
-    
+
     .mobile-menu-btn {
         display: block;
         order: 3;
@@ -213,7 +308,7 @@ input[type="submit"]{
         right: 1rem;
         top: 1rem;
     }
-    
+
     #navlinks {
         display: none;
         order: 4;
@@ -224,16 +319,16 @@ input[type="submit"]{
         padding-top: 1rem;
         border-top: 1px solid rgba(255, 255, 255, 0.2);
     }
-    
+
     #navlinks.active {
         display: flex;
     }
-    
+
     #navlinks a {
         margin: 0;
         padding: 0.5rem 0;
     }
-    
+
     /* Hero section responsive */
     header {
         flex-direction: column;
@@ -241,23 +336,23 @@ input[type="submit"]{
         padding: 2rem 1rem;
         height: auto;
     }
-    
+
     .hero__left-container {
         flex-direction: row;
         justify-content: center;
         gap: 2rem;
         width: 100%;
     }
-    
+
     .hero__left-container .hero__line {
         display: none;
     }
-    
+
     .hero__left-container .hero__social-icons {
         flex-direction: row;
         gap: 1rem;
     }
-    
+
     .hero__right-container {
         width: 100%;
         flex-direction: column;
@@ -265,26 +360,26 @@ input[type="submit"]{
         align-items: center;
         gap: 2rem;
     }
-    
+
     .hero__right-container .hero__title {
         font-size: 2rem;
     }
-    
+
     .hero__right-container .hero__description {
         font-size: 0.9rem;
         line-height: 1.5;
     }
-    
+
     .right-text {
         width: 100%;
         text-align: center;
     }
-    
+
     .right-form form {
         width: 100%;
         max-width: 400px;
     }
-    
+
     form textarea {
         width: 100%;
         resize: vertical;
@@ -296,28 +391,28 @@ input[type="submit"]{
     #logo h1 {
         font-size: 1.2rem;
     }
-    
+
     .hero__right-container .hero__title {
         font-size: 1.5rem;
     }
-    
+
     .hero__right-container .hero__description {
         font-size: 0.8rem;
     }
-    
+
     .right-form form {
         padding: 0.8rem;
     }
-    
+
     form input {
         padding: 0.8rem;
         font-size: 0.9rem;
     }
-    
+
     form label {
         font-size: 0.9rem;
     }
-    
+
     input[type="submit"] {
         padding: 0.8rem;
         font-size: 0.9rem;

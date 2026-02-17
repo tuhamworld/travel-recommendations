@@ -43,7 +43,7 @@ function displayResults(items) {
   const resultsDiv = document.getElementById("result");
   resultsDiv.innerHTML = "";
 
-  items.slice(0, 2).forEach((item) => {
+  items.forEach((item) => {
     const card = document.createElement("div");
     card.classList.add("card");
 
@@ -94,6 +94,7 @@ const handleResults = () => {
 
 const clearResults = () => {
   resultsDiv.innerHTML = "";
+  searchInput.value = "";
 };
 
 searchBtn.addEventListener("click", handleResults);
