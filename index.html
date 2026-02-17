@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Recommendation</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar starts here -->
+    <nav>
+
+        <a href="./index.html" id="logo">
+            <img src="./assets/icons/aeroplane-plane-svgrepo-com.svg" class="icon" alt="travelboom" srcset="">
+            <h1>TravelBloom</h1>
+        </a>
+
+        <ul id="navlinks">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./pages/about.html">About Us</a></li>
+            <li><a href="./pages/contact.html">Contact Us</a></li>
+        </ul>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">&#9776;</button>
+
+        <div class="searchBox">
+            <input type="search" id="search" placeholder="Enter a destination or keyword" />
+
+            <img src="./assets/icons/search-svgrepo-com.svg" class="search-icon" alt="search-icon" srcset="">
+
+            <button class="searchBtn btn">Search</button>
+            <button class="resetBtn btn">Clear</button>
+
+
+
+        </div>
+    </nav>
+    <!-- Navbar ends here -->
+
+    <!-- Hero section starts here -->
+    <header>
+
+        <div class="hero__left-container">
+            <div class="hero__line"></div>
+            <div class="hero__social-icons">
+                <img src="./assets/icons/twitter.svg" alt="" class="social__icon" srcset="">
+                <img src="./assets/icons/facebook.svg" alt="" class="social__icon" srcset="">
+                <img src="./assets/icons/instagram.svg" alt="" class="social__icon" srcset="">
+                <img src="./assets/icons/youtube.svg" alt="" class="social__icon" srcset="">
+
+            </div>
+
+
+        </div>
+
+        <div class="hero__right-container">
+            <h2 class="hero__title">Explore Dream Destination</h2>
+            <p class="hero__description">It encourages exploration of unfamiliar territories, embracing diverse cultures
+                and landscapes, while pursuing the desired destination that captivates the heart and ignites a sense of
+                wonder.</p>
+            <button class="hero__cta">Book Now</button>
+
+        </div>
+
+        <div class="hero__far-right-container" id="result">
+            <!-- displays result for searches -->
+        </div>
+
+    </header>
+    <!-- Hero section ends here -->
+
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
